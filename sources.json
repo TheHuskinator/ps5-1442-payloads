@@ -1,0 +1,133 @@
+{
+  "_comment": "Add a repo: copy a block and edit it. Remove a repo: delete its block. 'repo' is owner/name on GitHub. 'asset_glob' matches release asset names (string or list; a direct .elf is preferred over a .zip). 'zip_elf_glob' picks the .elf inside a .zip. 'filename' is the name saved on the PS5 (must end in .elf). 'include_prereleases': true also considers releases marked pre-release.",
+  "catalog_name": "PS5 14.42 Payloads",
+  "sources": [
+    {
+      "id": "kstuff",
+      "name": "kstuff (ElKerninoStuff)",
+      "repo": "Fenix46/kstuff-ng-14.xx",
+      "category": "Core",
+      "description": "kstuff-ng kernel patches for PS5 14.xx firmware. Load this first, before ShadowMountPlus.",
+      "include_prereleases": false,
+      "asset_glob": "kstuff.elf",
+      "filename": "kstuff.elf"
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "repo": "drakmor/ShadowMountPlus",
+      "category": "Mounting",
+      "description": "Background auto-mounter for game backups (.ffpfsc, folder games, exFAT/UFS images) on internal, USB and SMB storage.",
+      "include_prereleases": true,
+      "asset_glob": [
+        "shadowmountplus.elf",
+        "*.zip"
+      ],
+      "zip_elf_glob": "*shadowmountplus*.elf",
+      "filename": "shadowmountplus.elf"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "repo": "HSgod/ViceTuner",
+      "category": "Game Mods",
+      "description": "Unlock FPS / FrameGen / VRR LFC options for GTA on a jailbroken PS5.",
+      "include_prereleases": true,
+      "asset_glob": "*.elf",
+      "filename": "ViceTuner.elf"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader",
+      "repo": "eymenhuda/elnino-autoloader",
+      "category": "Core",
+      "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42.",
+      "include_prereleases": false,
+      "asset_glob": "*elninoautoloader*.elf",
+      "filename": "elnino-autoloader.elf"
+    },
+    {
+      "id": "ps5upload",
+      "name": "PS5Upload",
+      "repo": "phantomptr/ps5upload",
+      "category": "Networking",
+      "description": "PS5-side payload for PS5Upload: send games, apps and homebrew to the PS5 and manage it from PC, phone or browser.",
+      "include_prereleases": false,
+      "asset_glob": "ps5upload*.elf",
+      "filename": "ps5upload.elf"
+    },
+    {
+      "id": "ftpsrv",
+      "name": "FTP Server",
+      "repo": "ps5-payload-dev/ftpsrv",
+      "category": "Networking",
+      "description": "FTP server for jailbroken PS5s.",
+      "include_prereleases": false,
+      "asset_glob": "ftpsrv-ps5.elf",
+      "filename": "ftpsrv-ps5.elf"
+    },
+    {
+      "id": "aniketoshen",
+      "name": "AniketosHEN",
+      "repo": "Andrew-dll/AniketosHEN_2.0",
+      "category": "Core",
+      "description": "All-in-one HEN for jailbroken PS5 with official 14.40/14.42 support (built-in kstuff stays off on 14.xx, so pair with kstuff-ng-14.xx).",
+      "include_prereleases": false,
+      "asset_glob": "AniketosHEN.elf",
+      "filename": "AniketosHEN.elf"
+    },
+    {
+      "id": "ps5debug-ng",
+      "name": "ps5debug-NG",
+      "repo": "Pharaoh2k/ps5debug-NG",
+      "category": "Debug",
+      "description": "PS5 debugger payload (userland TCP debug server) with firmware support through 14.42, for cheats and memory tools.",
+      "include_prereleases": false,
+      "asset_glob": "ps5debug-NG*.elf",
+      "filename": "ps5debug-NG.elf"
+    },
+    {
+      "id": "discord-ng",
+      "name": "Discord NG",
+      "repo": "geodox/ps5-discord-ng",
+      "category": "Networking",
+      "description": "Discord voice chat and streaming on PS5 without PSN (confirmed on FW 14.42).",
+      "include_prereleases": false,
+      "asset_glob": "ps5-discord-ng*.elf",
+      "filename": "ps5-discord-ng.elf"
+    },
+    {
+      "id": "hearbridge",
+      "name": "HearBridge",
+      "repo": "X-F1REBALL-X/HearBridge-PS5",
+      "category": "Utilities",
+      "description": "Routes PS5 audio to Bluetooth headphones (rebuilt with FW 14.42 SDK).",
+      "include_prereleases": false,
+      "asset_glob": "HearBridge*.elf",
+      "filename": "HearBridge.elf"
+    },
+    {
+      "id": "dump-forge",
+      "name": "Dump Forge",
+      "repo": "quer3q/ps5-dump-forge",
+      "category": "Utilities",
+      "description": "PS5 game dump toolkit with firmware support up to 14.42.",
+      "include_prereleases": false,
+      "asset_glob": "ps5-dump-forge*-ps5.elf",
+      "filename": "ps5-dump-forge.elf"
+    },
+    {
+      "id": "map-by-tzc",
+      "name": "map by tzc (GTA VI Menu)",
+      "repo": "re4re43/map",
+      "category": "Game Mods",
+      "description": "GTA VI story-mode mod menu with pet companion system (R3 + D-pad Left; 1.0.5 14.42 beta targets PPSA38500).",
+      "include_prereleases": true,
+      "asset_glob": [
+        "*1442*.elf",
+        "*.elf"
+      ],
+      "filename": "map_1442.elf"
+    }
+  ]
+}
