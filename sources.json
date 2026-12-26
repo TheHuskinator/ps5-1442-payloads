@@ -140,15 +140,15 @@
       "filename": "ps5-dev-dumper.elf"
     },
     {
-      "id": "selfdec",
-      "name": "selfdec (14.42 eboot Decrypter)",
-      "repo": "smeadows0155/ps5-app-dumper",
+      "id": "ps5-app-dumper",
+      "name": "PS5 App Dumper (14.42)",
+      "repo": "dorny0703/ps5-app-dumper",
       "category": "Utilities",
-      "description": "Standalone 14.42 SELF decrypter for live-mounted PPSA01547 eboot.bin (writes /data/selfdec_eboot.elf and /data/selfdec.log).",
-      "local_file": "static/selfdec_1442_smeadows.elf",
-      "version": "26512cd-14.42",
+      "description": "PS5 App Dumper v2.10 rebuilt with FW 14.00-14.42 self-pager offset (0xE13E00). Web UI on port 8081.",
+      "local_file": "static/ps5-app-dumper_v2.10-fw1442.elf",
+      "version": "v2.10-fw1442",
       "last_update": "2026-12-26",
-      "filename": "selfdec_1442.elf"
+      "filename": "ps5-app-dumper.elf"
     }
   ]
 }
