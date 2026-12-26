@@ -128,6 +128,27 @@
         "*.elf"
       ],
       "filename": "map_1442.elf"
+    },
+    {
+      "id": "ps5-dev-dumper",
+      "name": "PS5 Dev Dumper",
+      "repo": "geodox/ps5-dev-dumper",
+      "category": "Utilities",
+      "description": "Interactive on-console system/firmware file dumper for homebrew development and porting (confirmed on FW 14.42).",
+      "include_prereleases": false,
+      "asset_glob": "ps5-dev-dumper*.elf",
+      "filename": "ps5-dev-dumper.elf"
+    },
+    {
+      "id": "selfdec",
+      "name": "selfdec (14.42 eboot Decrypter)",
+      "repo": "smeadows0155/ps5-app-dumper",
+      "category": "Utilities",
+      "description": "Standalone 14.42 SELF decrypter for live-mounted PPSA01547 eboot.bin (writes /data/selfdec_eboot.elf and /data/selfdec.log).",
+      "local_file": "static/selfdec_1442_smeadows.elf",
+      "version": "26512cd-14.42",
+      "last_update": "2026-12-26",
+      "filename": "selfdec_1442.elf"
     }
   ]
 }

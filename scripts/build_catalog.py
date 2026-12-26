@@ -145,6 +145,36 @@ def build_entry(src, pages_base, site_dir):
     filename = src.get("filename") or (sid + ".elf")
     if not filename.lower().endswith(".elf"):
         raise RuntimeError("filename %r must end in .elf" % filename)
+    local_file = src.get("local_file")
+    if local_file:
+        with open(local_file, "rb") as f:
+            elf = f.read()
+        if not elf.startswith(b"\x7fELF"):
+            warn("%s: local file does not start with the ELF magic bytes" % sid)
+        out_dir = os.path.join(site_dir, "payloads", sid)
+        os.makedirs(out_dir, exist_ok=True)
+        with open(os.path.join(out_dir, filename), "wb") as f:
+            f.write(elf)
+        url = "%s/payloads/%s/%s" % (pages_base, sid, filename)
+        checksum = sha256_hex(elf)
+        entry = {
+            "id": sid,
+            "name": src.get("name") or name,
+            "filename": filename,
+            "url": url,
+            "version": src.get("version") or "",
+            "last_update": src.get("last_update") or "",
+            "description": src.get("description") or "",
+            "category": src.get("category") or "Uncategorized",
+            "checksum": checksum,
+            "author": src.get("author") or owner,
+            "source": "https://github.com/%s/%s" % (owner, name),
+        }
+        if src.get("details_url"):
+            entry["details_url"] = src["details_url"]
+        log("OK   %-20s %-14s local %s (hosted on Pages)  sha256=%s  (%d bytes)" % (sid, entry["version"], local_file, checksum, len(elf)))
+        return entry
+
     include_pre = bool(src.get("include_prereleases", False))
     asset_globs = as_list(src.get("asset_glob"), ["*.elf", "*.zip"])
     zip_globs = as_list(src.get("zip_elf_glob"), [])
