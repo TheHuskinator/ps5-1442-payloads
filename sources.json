@@ -149,6 +149,15 @@
       "version": "v2.10-fw1442",
       "last_update": "2026-12-26",
       "filename": "ps5-app-dumper.elf"
+    },
+    {
+      "id": "vicetuner-fg-dataonly",
+      "name": "ViceTuner FG Data-Only (Retail XOM)",
+      "repo": "TheDoctorTTV/ViceTuner-fg-dataonly",
+      "category": "Game Mods",
+      "description": "Unofficial ViceTuner fork adding 30 to 60 Frame Generation on retail PSN/disc GTA VI (FW 14.42, base PS5, PPSA01547 01.003.001) without patching game code.",
+      "asset_pattern": "ViceTuner.*\\.elf$",
+      "filename": "vicetuner-fg-dataonly.elf"
     }
   ]
 }
