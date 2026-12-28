@@ -160,6 +160,19 @@
       "description": "Unofficial ViceTuner fork adding 30 to 60 Frame Generation on retail PSN/disc GTA VI (FW 14.42, base PS5, PPSA01547 01.003.001) without patching game code.",
       "asset_pattern": "ViceTuner.*\\.elf$",
       "filename": "vicetuner-fg-dataonly.elf"
+    },
+    {
+      "id": "vi-modloader",
+      "name": "VIModLoader (GTA VI PC Mods)",
+      "repo": "flashierpeak/VIModLoader",
+      "category": "Game Mods",
+      "description": "Runs PC GTA VI .asi/.dll mods as they are, loaded from /data/GTAVI-MODS or a USB GTAVI-MODS folder (tested on FW 14.42 with the retail store copy, game 01.003.001). Single-player beta.",
+      "include_prereleases": true,
+      "asset_glob": [
+        "VImodloader*.elf",
+        "*.elf"
+      ],
+      "filename": "vimodloader.elf"
     }
   ]
 }
