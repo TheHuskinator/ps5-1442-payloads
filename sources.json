@@ -121,9 +121,11 @@
       "name": "map by tzc (GTA VI Menu)",
       "repo": "re4re43/map",
       "category": "Game Mods",
-      "description": "GTA VI story-mode mod menu with pet companion system (R3 + D-pad Left; 1.0.5 14.42 beta targets PPSA38500).",
+      "description": "GTA VI story-mode mod menu with pet companion system (R3 + D-pad Left; 1.0.5 v2 14.42 beta with Pro support and broader game-version compatibility).",
       "include_prereleases": true,
       "asset_glob": [
+        "*1442*v2*.elf",
+        "*v2*.elf",
         "*1442*.elf",
         "*.elf"
       ],
