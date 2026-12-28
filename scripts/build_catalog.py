@@ -101,16 +101,18 @@ def parse_time(s):
 
 
 def pick_asset(release, asset_globs):
-    """Return (asset, kind) where kind is 'elf' or 'zip', preferring a direct .elf/.bin."""
+    """Return (asset, kind) where kind is 'elf' or 'zip', preferring direct .elf/.bin in glob priority order."""
     assets = release.get("assets") or []
-    direct = [a for a in assets if glob_match(a["name"], asset_globs)
-              and a["name"].lower().endswith((".elf", ".bin"))]
-    if direct:
-        return direct[0], "elf"
-    zips = [a for a in assets if glob_match(a["name"], asset_globs)
-            and a["name"].lower().endswith(".zip")]
-    if zips:
-        return zips[0], "zip"
+    for g in asset_globs:
+        direct = [a for a in assets if glob_match(a["name"], [g])
+                  and a["name"].lower().endswith((".elf", ".bin"))]
+        if direct:
+            return direct[0], "elf"
+    for g in asset_globs:
+        zips = [a for a in assets if glob_match(a["name"], [g])
+                and a["name"].lower().endswith(".zip")]
+        if zips:
+            return zips[0], "zip"
     return None, None
 
 
