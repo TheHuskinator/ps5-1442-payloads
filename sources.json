@@ -173,6 +173,18 @@
         "*.elf"
       ],
       "filename": "vimodloader.elf"
+    },
+    {
+      "id": "openleonida-menu",
+      "name": "OpenLeonidaMenu (GTA VI)",
+      "repo": "jamesst20/OpenLeonidaMenu",
+      "category": "Game Mods",
+      "description": "Open-source GTA VI story mode mod menu for PPSA01547 and PPSA38500 (01.002.001 / 01.003.001, including backports) on FW 14.42. Press R3 + D-pad Right in-game.",
+      "asset_glob": [
+        "OpenLeonidaMenu*.elf",
+        "*.elf"
+      ],
+      "filename": "openleonida-menu.elf"
     }
   ]
 }
