@@ -67,6 +67,16 @@
       "filename": "ftpsrv-ps5.elf"
     },
     {
+      "id": "zftpd",
+      "name": "zftpd FTP Server",
+      "repo": "seregonwar/zftpd",
+      "category": "Networking",
+      "description": "Lightweight FTP server for PS5 on port 2120.",
+      "include_prereleases": false,
+      "asset_glob": "zftpd-ps5-v*.elf",
+      "filename": "zftpd-ps5.elf"
+    },
+    {
       "id": "aniketoshen",
       "name": "AniketosHEN",
       "repo": "Andrew-dll/AniketosHEN_2.0",
