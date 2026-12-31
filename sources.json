@@ -206,6 +206,16 @@
       "include_prereleases": false,
       "asset_glob": "nanodns.elf",
       "filename": "nanodns.elf"
+    },
+    {
+      "id": "pkg-manager",
+      "name": "PKG Manager",
+      "repo": "itsPLK/ps5-pkg-manager",
+      "category": "Utilities",
+      "description": "Browse and install packages from USB drives, SMB shares or directly over the local network (FW 14.42 support). Web UI on port 8844.",
+      "include_prereleases": false,
+      "asset_glob": "pkg-manager_v*.elf",
+      "filename": "pkg-manager.elf"
     }
   ]
 }
