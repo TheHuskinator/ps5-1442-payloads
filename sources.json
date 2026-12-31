@@ -186,6 +186,16 @@
         "*.elf"
       ],
       "filename": "openleonida-menu.elf"
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "repo": "MiladRTX/Breeze",
+      "category": "Utilities",
+      "description": "Custom PS5 fan curve payload with a web panel. Live CPU/GPU temps, 24-hour history and presets (FW 14.42 build).",
+      "include_prereleases": false,
+      "asset_glob": "breeze.elf",
+      "filename": "breeze.elf"
     }
   ]
 }
