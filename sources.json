@@ -196,6 +196,16 @@
       "include_prereleases": false,
       "asset_glob": "breeze.elf",
       "filename": "breeze.elf"
+    },
+    {
+      "id": "nanodns",
+      "name": "nanoDNS",
+      "repo": "drakmor/nanoDNS",
+      "category": "Networking",
+      "description": "Local DNS proxy on the PS5 that blocks PlayStation update servers by default (FW 1.00-14.42).",
+      "include_prereleases": false,
+      "asset_glob": "nanodns.elf",
+      "filename": "nanodns.elf"
     }
   ]
 }
